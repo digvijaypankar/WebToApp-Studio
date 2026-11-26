@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# PyInstaller output and generated Android projects
+build/
+dist/
+WebToApp_Output/
+node_modules/
+**/node_modules/
+**/.gradle/
+*.exe
+*.apk
+*.aab
+*.ipa
+
+# Local secrets and databases
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+
+# Windows
+Thumbs.db
+Desktop.ini
